@@ -470,3 +470,5 @@ img{max-width:100%}
 
 /* live demo link underline */
 .proj .links a{text-decoration:underline!important;text-underline-offset:5px;text-decoration-thickness:2px}
+
+.tool-logo{width:42px;height:42px;object-fit:contain;display:block;margin:0 auto 10px}
